@@ -2,6 +2,10 @@
 
 A full-stack React application built with modern tools for rapid prototyping and development.
 
+🔗 **[View on GitHub](https://github.com/PlayaLink/connect-legacy)**
+
+A modern React app starter with Supabase backend integration and Figma MCP server for design-to-code workflows.
+
 ## 🚀 Tech Stack
 
 - **Frontend**: React 18 + TypeScript + Vite
